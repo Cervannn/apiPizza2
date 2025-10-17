@@ -16,8 +16,7 @@ app.listen(PORTA, () => {
 
 const listaDeClientes = [
     { id: 1, nome: 'João Silva', email: 'joao.silva@exemple.com'},
-    { id: 2, nome: 'Maria Santos', email: 'maria.santos@exemple.com'},
-    { id: 3, nome: 'Pedro Almeida', email: 'pedro.almeida@exemple.com'}
+    { id: 2, nome: 'Maria Santos', email: 'maria.santos@exemple.com'}
 ];
 
 app.get('/clientes', (req, res) => {
@@ -40,7 +39,7 @@ app.get('/clientes/:id', (req, res) => {
 app.post('/clientes', (req, res) => {
     const novoCliente = req.body;
 
-    console.log('Recebemos um novo cliente:', novoCliente);
+    console.log('Criamos um novo cliente:', novoCliente);
 
     res.json({ message: `Cliente ${novoCliente.nome} cadastrado com sucesso!`, data: novoCliente})
     
